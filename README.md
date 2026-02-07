@@ -1,19 +1,20 @@
 # Password Strength Checker
 
-This is a simple cybersecurity mini project written in Python.
+This is a simple cybersecurity mini project written in Python to evaluate password strength and promote secure authentication practices.
 
 ## Description
-The program checks the strength of a password based on:
-- Length
-- Uppercase and lowercase letters
-- Numbers
-- Special characters
+
+The Password Strength Checker is a Python-based cybersecurity mini project that evaluates the strength of a password using multiple security rules. 
+The program checks the password length and verifies the presence of uppercase letters, lowercase letters, numbers, and special characters. 
+This project helps users understand the importance of strong passwords and basic authentication security concepts.
 
 ## Technologies Used
-- Python
+Python
 
 ## Purpose
-This project helps users understand how strong their passwords are and encourages better security practices.
+
+The purpose of this project is to help users evaluate the strength of their passwords and understand the importance of strong password practices in cybersecurity. 
+It also provides basic awareness of authentication security and encourages the use of secure passwords.
 
 ## Author
 Mini Mersha
